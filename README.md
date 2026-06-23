@@ -1,0 +1,1 @@
+# uttarakannada_sti_new
